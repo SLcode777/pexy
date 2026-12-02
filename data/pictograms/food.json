@@ -194,6 +194,34 @@
       }
     },
     {
+      "id": "green-beans",
+      "image": "🫛",
+      "translations": {
+        "fr": {
+          "label": "Haricots verts",
+          "phrases": [
+            { "emoji": "🫛", "text": "Je veux des haricots verts." },
+            { "emoji": "😋", "text": "J'aime les haricots verts." },
+            { "emoji": "🫛", "text": "Les haricots verts sont bons." },
+            { "emoji": "🍽️", "text": "Je mange des haricots verts." },
+            { "emoji": "🫛", "text": "Puis-je avoir des haricots verts ?" },
+            { "emoji": "🫛", "text": "Aimes-tu les haricots verts ?" }
+          ]
+        },
+        "en": {
+          "label": "Green beans",
+          "phrases": [
+            { "emoji": "🫛", "text": "I want green beans." },
+            { "emoji": "😋", "text": "I like green beans." },
+            { "emoji": "🫛", "text": "Green beans are good." },
+            { "emoji": "🍽️", "text": "I'm eating green beans." },
+            { "emoji": "🫛", "text": "Can I have some green beans?" },
+            { "emoji": "🫛", "text": "Do you like green beans?" }
+          ]
+        }
+      }
+    },
+    {
       "id": "chicken",
       "image": "🍗",
       "translations": {
@@ -469,6 +497,32 @@
             { "emoji": "🧂", "text": "It's too salty." },
             { "emoji": "😋", "text": "I like salt." },
             { "emoji": "🧂", "text": "Can I have the salt?" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "pepper",
+      "image": "🌶️",
+      "translations": {
+        "fr": {
+          "label": "Poivre",
+          "phrases": [
+            { "emoji": "🌶️", "text": "Je veux du poivre." },
+            { "emoji": "🍽️", "text": "Passe-moi le poivre." },
+            { "emoji": "🌶️", "text": "C'est trop poivré." },
+            { "emoji": "😋", "text": "J'aime le poivre." },
+            { "emoji": "🌶️", "text": "Puis-je avoir le poivre ?" }
+          ]
+        },
+        "en": {
+          "label": "Pepper",
+          "phrases": [
+            { "emoji": "🌶️", "text": "I want pepper." },
+            { "emoji": "🍽️", "text": "Pass me the pepper." },
+            { "emoji": "🌶️", "text": "It's too peppery." },
+            { "emoji": "😋", "text": "I like pepper." },
+            { "emoji": "🌶️", "text": "Can I have the pepper?" }
           ]
         }
       }
